@@ -12,6 +12,7 @@
 * Handle exceptions
 * Add tooltip/instructions to Create Views
 * Add multiple authors/translators inputs to works/latest entries(submissions)
+* Change verbiage to reflect GVSU Departments of Classics and CIS, as well as the “Society for Classical Studies Committee for the Translation of Classical Authors”. 
 
 
 ## How it Works
