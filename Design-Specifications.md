@@ -38,13 +38,18 @@ But also:
 * ?? Metadata from publishers or libraries/WorldCat? (Kyle & Matt librarians at GVSU—screen scraping tool?)
 
 ## Administration:
-5 levels:
+Five levels
+
 1. Data entry
-2. Editor
-* Oversee data entry and approve
-3. Administrator
-4. Super-Administrator
-5. Manager
+
+1. Editor (Oversee data entry and approve)
+
+1. Administrator
+
+1. Super-Administrator
+
+1. Manager
+
 
 Workflow:
 * Workflow: Entry -> Editor -> Administrator 
